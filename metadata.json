@@ -1,0 +1,5 @@
+{
+  "name": "Fanton Drive",
+  "description": "A front-end file manager application that allows users to upload, view, edit, and filter files. All data is stored in-memory.",
+  "requestFramePermissions": []
+}
